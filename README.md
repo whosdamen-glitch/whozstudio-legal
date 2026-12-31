@@ -1,6 +1,10 @@
-# Relic Wave: Legendary Merge — Legal pages
+# Whoz Studio (후즈 스튜디오) — Legal pages
 
-Whoz Studio (후즈 스튜디오) · com.whozstudio.relicwave
+## 달콤상점 카페: 디저트 머지 · com.whozstudio.dalkomcafe
+
+- Privacy Policy / 개인정보처리방침: https://whosdamen-glitch.github.io/whozstudio-legal/dalkomcafe-privacy.html
+
+## 렐릭 웨이브: 전설적인 합성 마스터 · com.whozstudio.relicwave
 
 - Privacy Policy / 개인정보처리방침: https://whosdamen-glitch.github.io/whozstudio-legal/privacy.html
 - Account & Data Deletion / 계정 및 데이터 삭제: https://whosdamen-glitch.github.io/whozstudio-legal/delete-account.html
