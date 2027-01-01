@@ -1,5 +1,9 @@
 # Whoz Studio (후즈 스튜디오) — Legal pages
 
+## 망하면 또 환생함 · com.whozstudio.rebirthlife
+
+- Privacy Policy / 개인정보처리방침: https://whosdamen-glitch.github.io/whozstudio-legal/rebirthlife-privacy.html
+
 ## 퇴근 후 한 골 - 슬링샷 축구 · com.whozstudio.afterworkgoal
 
 - Privacy Policy / 개인정보처리방침: https://whosdamen-glitch.github.io/whozstudio-legal/afterworkgoal-privacy.html
