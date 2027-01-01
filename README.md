@@ -1,5 +1,9 @@
 # Whoz Studio (후즈 스튜디오) — Legal pages
 
+## 퇴근 후 한 골 - 슬링샷 축구 · com.whozstudio.afterworkgoal
+
+- Privacy Policy / 개인정보처리방침: https://whosdamen-glitch.github.io/whozstudio-legal/afterworkgoal-privacy.html
+
 ## 달콤상점 카페: 디저트 머지 · com.whozstudio.dalkomcafe
 
 - Privacy Policy / 개인정보처리방침: https://whosdamen-glitch.github.io/whozstudio-legal/dalkomcafe-privacy.html
