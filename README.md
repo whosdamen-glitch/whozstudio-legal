@@ -3,6 +3,7 @@
 ## 망하면 또 환생함 · com.whozstudio.rebirthlife
 
 - Privacy Policy / 개인정보처리방침: https://whosdamen-glitch.github.io/whozstudio-legal/rebirthlife-privacy.html
+- Data Deletion Request / 데이터 삭제 요청: https://whosdamen-glitch.github.io/whozstudio-legal/rebirthlife-data-deletion.html
 
 ## 퇴근 후 한 골 - 슬링샷 축구 · com.whozstudio.afterworkgoal
 
